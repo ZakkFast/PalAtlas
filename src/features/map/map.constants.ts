@@ -1,0 +1,2 @@
+export const PLACEHOLDER_MAP_WIDTH = 1000;
+export const PLACEHOLDER_MAP_HEIGHT = 1000;
