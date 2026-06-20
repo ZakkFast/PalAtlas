@@ -1,13 +1,55 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: dark;
+  --background: #050607;
+  --foreground: #f8fafc;
+  --muted: #b7c0cc;
+  --subtle: #7f8b99;
+  --panel: #0d1117;
+  --panel-strong: #111821;
+  --border: #242b36;
+  --accent: #56dff3;
+  --accent-hover: #7eeafa;
+  --accent-foreground: #041014;
+  --map-background: radial-gradient(
+      circle at 72% 34%,
+      rgba(86, 223, 243, 0.18),
+      transparent 28%
+    ),
+    radial-gradient(circle at 24% 68%, rgba(20, 184, 166, 0.14), transparent 24%),
+    linear-gradient(135deg, #071314 0%, #091013 46%, #0e2228 100%);
+  --map-grid: rgba(248, 250, 252, 0.08);
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.34);
+}
+
+[data-theme="light"] {
   color-scheme: light;
+  --background: #f7fafc;
+  --foreground: #08111f;
+  --muted: #526173;
+  --subtle: #738195;
+  --panel: #ffffff;
+  --panel-strong: #eef6f9;
+  --border: #d9e3ea;
+  --accent: #0891b2;
+  --accent-hover: #0e7490;
+  --accent-foreground: #f8fdff;
+  --map-background: radial-gradient(
+      circle at 72% 34%,
+      rgba(8, 145, 178, 0.18),
+      transparent 28%
+    ),
+    radial-gradient(circle at 24% 68%, rgba(20, 184, 166, 0.14), transparent 24%),
+    linear-gradient(135deg, #d9f4f5 0%, #edf7fb 48%, #cbe7ef 100%);
+  --map-grid: rgba(8, 17, 31, 0.08);
+  --shadow: 0 24px 80px rgba(8, 17, 31, 0.16);
 }
 
 body {
   min-height: 100vh;
-  background: #f8fafc;
-  color: #020617;
+  background: var(--background);
+  color: var(--foreground);
 }
 
 a {
